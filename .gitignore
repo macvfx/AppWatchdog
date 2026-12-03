@@ -1,0 +1,3 @@
+.DS_Store
+# Personal config never lives here; it is installed to ~/Library/Application Support/AppWatchdog/
+watchdog.conf

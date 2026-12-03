@@ -1,0 +1,17 @@
+# App Watchdog config: tab-separated, # starts a comment. Copy to
+# ~/Library/Application Support/AppWatchdog/watchdog.conf and edit.
+#
+# app   <bundle id>  <label>
+# log   <bundle id>  <label>  <directory>  <file glob>  <max age, minutes>
+# pref  <bundle id>  <label>  <defaults domain>  <date key>  <max age, minutes>
+#
+# Keep sources out of ~/Desktop, ~/Documents and ~/Downloads: the agent runs /bin/bash,
+# which privacy protection blocks from those folders. Use a log in ~/Library or a pref.
+
+app	com.example.BackupApp	Backup App
+app	com.example.MountApp	Mount App
+
+# An hourly plan: allow a missed run plus a retry before warning.
+log	com.example.BackupApp	Backup App: Plan1	~/Library/Application Support/BackupApp/Logs	*-Plan1.log	180
+# A daily job that records its last run in its preferences.
+pref	com.example.OtherApp	Other App: daily	com.example.OtherApp	lastScheduledRun	1800
