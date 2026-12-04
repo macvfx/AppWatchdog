@@ -8,7 +8,7 @@
 # Keep sources out of ~/Desktop, ~/Documents and ~/Downloads: the agent runs /bin/bash,
 # which privacy protection blocks from those folders. Use a log in ~/Library or a pref.
 
-app	com.example.BackupApp	Backup App
+app	com.example.BackupApp	Backup App	/Applications/Backup App.app
 app	com.example.MountApp	Mount App
 
 # An hourly plan: allow a missed run plus a retry before warning.

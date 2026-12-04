@@ -39,11 +39,14 @@ your config and log.
 `~/Library/Application Support/AppWatchdog/watchdog.conf`: tab-separated, `#` for comments.
 
 ```
-app   <bundle id>  <label>
+app   <bundle id>  <label>  [app path]
 log   <bundle id>  <label>  <directory>  <file glob>  <max age, minutes>
 pref  <bundle id>  <label>  <defaults domain>  <date key>  <max age, minutes>
 ```
 
+- Give an `app` line its path (for example `/Applications/Foo.app`) if you ever run test
+  builds of the same app. Without it, `open -b` reopens whichever copy Launch Services
+  picks, which after a test session can be the Debug build in DerivedData.
 - `log` uses the modification time of the newest file matching the glob.
 - `pref` reads a date written by `UserDefaults`, such as `2026-01-01 09:00:00 +0000`.
 - Set limits to the interval plus room for one missed run. For example, use 180 for an

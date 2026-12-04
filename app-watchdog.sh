@@ -14,10 +14,14 @@
 #   app-watchdog.sh resume <bundle id|all>
 #
 # Config: tab-separated lines in watchdog.conf, # starts a comment.
-#   app   <bundle id>  <label>
+#   app   <bundle id>  <label>  [app path]
 #   log   <bundle id>  <label>  <directory>  <file glob>  <max age, minutes>
 #   pref  <bundle id>  <label>  <defaults domain>  <date key>  <max age, minutes>
-# A leading ~ in <directory> means your home folder.
+# A leading ~ in <directory> or [app path] means your home folder.
+# Give [app path] (e.g. /Applications/Foo.app) when test builds of the same app exist:
+# without it `open -b` reopens whichever copy Launch Services picks, which can be a
+# Debug build in DerivedData. With it, the app is reopened from that path, and a copy
+# running from anywhere else counts as running (so a test build is not doubled up).
 #
 # Bash 3.2 (the macOS /bin/bash): no associative arrays, no ${var,,}.
 
@@ -86,8 +90,9 @@ state_key() {   # a file name for one check
     printf '%s' "$1" | tr -c 'A-Za-z0-9._-' '_'
 }
 
-check_app() {   # $1 bundle id, $2 label
-    local id="$1" label="$2"
+check_app() {   # $1 bundle id, $2 label, $3 optional app path
+    local id="$1" label="$2" path="${3:-}"
+    case "$path" in "~"/*) path="$HOME${path#\~}" ;; esac
     if is_running "$id"; then
         [ "$STATUS" = 1 ] && say "  running   $label ($id)"
         return
@@ -104,7 +109,12 @@ check_app() {   # $1 bundle id, $2 label
         say "  would reopen $label ($id)"
         return
     fi
-    if open -g -b "$id" >/dev/null 2>&1; then
+    local how=(-b "$id")
+    if [ -n "$path" ]; then
+        if [ -d "$path" ]; then how=("$path")
+        else log "app path $path not found for $label; reopening by bundle id"; fi
+    fi
+    if open -g "${how[@]}" >/dev/null 2>&1; then
         log "reopened $label ($id): it was not running"
         notify "App Watchdog" "$label was not running and has been reopened."
     else
@@ -192,7 +202,7 @@ run_checks() {
     local kind id label a b c
     # Apps first, so a reopened app has a whole pass before its freshness is judged again.
     while IFS=$'\t' read -r kind id label a b c; do
-        case "$kind" in app) check_app "$id" "$label" ;; esac
+        case "$kind" in app) check_app "$id" "$label" "$a" ;; esac
     done < <(grep -v '^[[:space:]]*#' "$CONF" | grep -v '^[[:space:]]*$')
 
     while IFS=$'\t' read -r kind id label a b c; do
