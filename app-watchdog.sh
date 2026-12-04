@@ -11,7 +11,7 @@
 #   app-watchdog.sh --dry-run        one pass, reports what it would do, changes nothing
 #   app-watchdog.sh status           prints every check and its current state
 #   app-watchdog.sh pause  <bundle id|all>   stop reopening/alerting (e.g. you quit on purpose)
-#   app-watchdog.sh resume <bundle id|all>
+#   app-watchdog.sh resume <bundle id|all>   (all also clears apps paused one by one)
 #
 # Config: tab-separated lines in watchdog.conf, # starts a comment.
 #   app   <bundle id>  <label>  [app path]
@@ -225,6 +225,8 @@ case "${1:-check}" in
         touch "$STATE/paused/$2"; log "paused $2"; say "Paused $2. Resume with: $0 resume $2" ;;
     resume)
         [ -n "${2:-}" ] || { say "usage: $0 resume <bundle id|all>"; exit 2; }
-        rm -f "$STATE/paused/$2"; log "resumed $2"; say "Resumed $2." ;;
+        # "all" clears every pause, including apps paused one by one.
+        if [ "$2" = all ]; then rm -f "$STATE/paused/"*; else rm -f "$STATE/paused/$2"; fi
+        log "resumed $2"; say "Resumed $2." ;;
     *) say "usage: $0 [check|--dry-run|status|pause <id|all>|resume <id|all>]"; exit 2 ;;
 esac
