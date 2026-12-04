@@ -4,9 +4,9 @@ A per-user LaunchAgent that keeps background Mac apps running and warns when the
 they should be doing goes stale.
 
 It exists because a menu bar backup app with launch-at-login (`SMAppService.mainApp`)
-quit one morning and stayed down for nine days. A login item starts the app at login
+quit one morning and stayed down for several days. Ooops! A login item starts the app at login
 and nothing more. If the app quits, nothing reopens it until the next login. Its
-schedule ran on in-app timers, so every backup was missed and nothing reported it.
+schedule ran on in-app timers, so every backup run was missed and nothing reported it.
 
 ## What it does
 
