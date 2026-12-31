@@ -1,0 +1,72 @@
+name: AppWatchdog
+options:
+  bundleIdPrefix: com.local
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+targets:
+  AppWatchdog:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources
+      # The app installs the same agent as install.sh, so it ships those exact files.
+      - path: ../app-watchdog.sh
+        buildPhase: resources
+      - path: ../install.sh
+        buildPhase: resources
+      - path: ../local.app-watchdog.plist.template
+        buildPhase: resources
+      - path: ../watchdog.conf.example
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.AppWatchdog
+        PRODUCT_NAME: AppWatchdog
+        INFOPLIST_FILE: Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      configs:
+        Release:
+          ENABLE_HARDENED_RUNTIME: YES
+    info:
+      path: Info.plist
+      properties:
+        CFBundleName: App Watchdog
+        CFBundleDisplayName: App Watchdog
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        LSMinimumSystemVersion: "$(MACOSX_DEPLOYMENT_TARGET)"
+        LSApplicationCategoryType: public.app-category.utilities
+        LSUIElement: true
+        NSPrincipalClass: NSApplication
+        NSHumanReadableCopyright: "Copyright © 2026. MIT License."
+  # No host app: running the tests never launches App Watchdog or touches real state.
+  AppWatchdogTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests
+      - path: Sources/Core
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.AppWatchdogTests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  AppWatchdog:
+    build:
+      targets:
+        AppWatchdog: all
+        AppWatchdogTests: [test]
+    test:
+      targets: [AppWatchdogTests]
+    archive:
+      config: Release

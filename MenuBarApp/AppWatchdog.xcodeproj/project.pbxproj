@@ -1,0 +1,471 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09AB3E219C37FA5EC03E9C3C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00BAD0EE720A580876000974 /* SettingsView.swift */; };
+		11865E4E9E9D3EEA33B26BF7 /* MenuPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 497143C65A4CB336FCB236DD /* MenuPanel.swift */; };
+		16AE83332D28650245A4DDD1 /* WatchdogModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E557E2FF11368AB64196FD7C /* WatchdogModel.swift */; };
+		26E6A5A0866CC5033376CFAB /* ReminderNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B308DFED0224E432DFE91F9 /* ReminderNotifier.swift */; };
+		2D2E35159B0780131F2A966A /* app-watchdog.sh in Resources */ = {isa = PBXBuildFile; fileRef = 518B3F20A639B6FAE8A54FBD /* app-watchdog.sh */; };
+		8A36A57A25B381D19B3190B0 /* install.sh in Resources */ = {isa = PBXBuildFile; fileRef = 444BA44AD99E47BBD3451AE3 /* install.sh */; };
+		96721228E2E9BDFC5CA24EAB /* PauseReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 277B1916F9968A6A969191D9 /* PauseReminder.swift */; };
+		B6A6821C67C71C2A2D0D265B /* WatchConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ACF021106F58C768D33AEEF /* WatchConfig.swift */; };
+		C5952D4D35597F42301808AD /* PauseReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 277B1916F9968A6A969191D9 /* PauseReminder.swift */; };
+		C908A08DBFFB9EC5CD460473 /* WatchdogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9925A6B08493F3183448BA80 /* WatchdogStore.swift */; };
+		CA8EBDA4284D1683348ED856 /* AppWatchdogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08337BF2B4542E450BD32C7E /* AppWatchdogApp.swift */; };
+		D9CD9AEE6878086D6E6ED8E7 /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E1A4BEB7C76350CE4A0EFBB /* HelpView.swift */; };
+		E7A52E97DAB90697FBCC73BC /* WatchdogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9925A6B08493F3183448BA80 /* WatchdogStore.swift */; };
+		E8EEF644F9ED61DAE1932ABF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 598F3B820D1A4AE0AA5C21B5 /* Assets.xcassets */; };
+		ED8DACCF34C56FC9332A07E9 /* watchdog.conf.example in Resources */ = {isa = PBXBuildFile; fileRef = F7B1380EA5BCB28EBC0C394F /* watchdog.conf.example */; };
+		EFA23F469B0278623EA6160D /* WatchdogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85668E64145D89932BF468DB /* WatchdogTests.swift */; };
+		F12729D78D693D02D51A303A /* local.app-watchdog.plist.template in Resources */ = {isa = PBXBuildFile; fileRef = E45E0B3FD890EA29BDC1F678 /* local.app-watchdog.plist.template */; };
+		FEB5743C5B378FB30E5C11F4 /* WatchConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ACF021106F58C768D33AEEF /* WatchConfig.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00BAD0EE720A580876000974 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		08337BF2B4542E450BD32C7E /* AppWatchdogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppWatchdogApp.swift; sourceTree = "<group>"; };
+		0E1A4BEB7C76350CE4A0EFBB /* HelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
+		277B1916F9968A6A969191D9 /* PauseReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PauseReminder.swift; sourceTree = "<group>"; };
+		444BA44AD99E47BBD3451AE3 /* install.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = install.sh; sourceTree = "<group>"; };
+		497143C65A4CB336FCB236DD /* MenuPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuPanel.swift; sourceTree = "<group>"; };
+		518B3F20A639B6FAE8A54FBD /* app-watchdog.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "app-watchdog.sh"; sourceTree = "<group>"; };
+		598F3B820D1A4AE0AA5C21B5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7ACF021106F58C768D33AEEF /* WatchConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConfig.swift; sourceTree = "<group>"; };
+		7B308DFED0224E432DFE91F9 /* ReminderNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderNotifier.swift; sourceTree = "<group>"; };
+		7CCB4F610B87ADD2128351B5 /* AppWatchdogTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AppWatchdogTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		85668E64145D89932BF468DB /* WatchdogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchdogTests.swift; sourceTree = "<group>"; };
+		9925A6B08493F3183448BA80 /* WatchdogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchdogStore.swift; sourceTree = "<group>"; };
+		A81626123FF60AD1D545B98F /* AppWatchdog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppWatchdog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E45E0B3FD890EA29BDC1F678 /* local.app-watchdog.plist.template */ = {isa = PBXFileReference; path = "local.app-watchdog.plist.template"; sourceTree = "<group>"; };
+		E557E2FF11368AB64196FD7C /* WatchdogModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchdogModel.swift; sourceTree = "<group>"; };
+		F7B1380EA5BCB28EBC0C394F /* watchdog.conf.example */ = {isa = PBXFileReference; path = watchdog.conf.example; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		07ECB8C2EBCACF5AE93715CD /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				08337BF2B4542E450BD32C7E /* AppWatchdogApp.swift */,
+				598F3B820D1A4AE0AA5C21B5 /* Assets.xcassets */,
+				7B308DFED0224E432DFE91F9 /* ReminderNotifier.swift */,
+				E557E2FF11368AB64196FD7C /* WatchdogModel.swift */,
+				6A968A7B224D4F8DA09D4177 /* Core */,
+				AF65C6061E3BC7B0BAECDCF8 /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		5EE36F700936961A0A387DE1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A81626123FF60AD1D545B98F /* AppWatchdog.app */,
+				7CCB4F610B87ADD2128351B5 /* AppWatchdogTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6A968A7B224D4F8DA09D4177 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				277B1916F9968A6A969191D9 /* PauseReminder.swift */,
+				7ACF021106F58C768D33AEEF /* WatchConfig.swift */,
+				9925A6B08493F3183448BA80 /* WatchdogStore.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		747D8F5772E131164099BA6C = {
+			isa = PBXGroup;
+			children = (
+				C933D86E65188B29A8CBBA26 /* App Watchdog */,
+				07ECB8C2EBCACF5AE93715CD /* Sources */,
+				7855781C2578857ECB29BE14 /* Tests */,
+				5EE36F700936961A0A387DE1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7855781C2578857ECB29BE14 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				85668E64145D89932BF468DB /* WatchdogTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		AF65C6061E3BC7B0BAECDCF8 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0E1A4BEB7C76350CE4A0EFBB /* HelpView.swift */,
+				497143C65A4CB336FCB236DD /* MenuPanel.swift */,
+				00BAD0EE720A580876000974 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C933D86E65188B29A8CBBA26 /* App Watchdog */ = {
+			isa = PBXGroup;
+			children = (
+				518B3F20A639B6FAE8A54FBD /* app-watchdog.sh */,
+				444BA44AD99E47BBD3451AE3 /* install.sh */,
+				E45E0B3FD890EA29BDC1F678 /* local.app-watchdog.plist.template */,
+				F7B1380EA5BCB28EBC0C394F /* watchdog.conf.example */,
+			);
+			name = "App Watchdog";
+			path = ..;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DB0BF211915A146DD7CAD085 /* AppWatchdog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 235AD9C4F2188BCA3F0EB47F /* Build configuration list for PBXNativeTarget "AppWatchdog" */;
+			buildPhases = (
+				57E40F7DBFACE1923FF19FF5 /* Sources */,
+				2AEFD05A653EEC98FE69BB3A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AppWatchdog;
+			packageProductDependencies = (
+			);
+			productName = AppWatchdog;
+			productReference = A81626123FF60AD1D545B98F /* AppWatchdog.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DE9976FFBB271A382B094FBE /* AppWatchdogTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A5E3BCA530F34463CC1CEDAD /* Build configuration list for PBXNativeTarget "AppWatchdogTests" */;
+			buildPhases = (
+				25F9D116F3B838BCC36CA043 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AppWatchdogTests;
+			packageProductDependencies = (
+			);
+			productName = AppWatchdogTests;
+			productReference = 7CCB4F610B87ADD2128351B5 /* AppWatchdogTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		173B10522CB93BCA1A960178 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					DB0BF211915A146DD7CAD085 = {
+						ProvisioningStyle = Manual;
+					};
+					DE9976FFBB271A382B094FBE = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 8E8876EF6A841DA6C052B829 /* Build configuration list for PBXProject "AppWatchdog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 747D8F5772E131164099BA6C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5EE36F700936961A0A387DE1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DB0BF211915A146DD7CAD085 /* AppWatchdog */,
+				DE9976FFBB271A382B094FBE /* AppWatchdogTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2AEFD05A653EEC98FE69BB3A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8EEF644F9ED61DAE1932ABF /* Assets.xcassets in Resources */,
+				2D2E35159B0780131F2A966A /* app-watchdog.sh in Resources */,
+				8A36A57A25B381D19B3190B0 /* install.sh in Resources */,
+				F12729D78D693D02D51A303A /* local.app-watchdog.plist.template in Resources */,
+				ED8DACCF34C56FC9332A07E9 /* watchdog.conf.example in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		25F9D116F3B838BCC36CA043 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5952D4D35597F42301808AD /* PauseReminder.swift in Sources */,
+				FEB5743C5B378FB30E5C11F4 /* WatchConfig.swift in Sources */,
+				E7A52E97DAB90697FBCC73BC /* WatchdogStore.swift in Sources */,
+				EFA23F469B0278623EA6160D /* WatchdogTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57E40F7DBFACE1923FF19FF5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA8EBDA4284D1683348ED856 /* AppWatchdogApp.swift in Sources */,
+				D9CD9AEE6878086D6E6ED8E7 /* HelpView.swift in Sources */,
+				11865E4E9E9D3EEA33B26BF7 /* MenuPanel.swift in Sources */,
+				96721228E2E9BDFC5CA24EAB /* PauseReminder.swift in Sources */,
+				26E6A5A0866CC5033376CFAB /* ReminderNotifier.swift in Sources */,
+				09AB3E219C37FA5EC03E9C3C /* SettingsView.swift in Sources */,
+				B6A6821C67C71C2A2D0D265B /* WatchConfig.swift in Sources */,
+				16AE83332D28650245A4DDD1 /* WatchdogModel.swift in Sources */,
+				C908A08DBFFB9EC5CD460473 /* WatchdogStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1AFB3CEA19620E20CF1F6873 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		57969F5949A336843C0F6416 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		84C04BD3C210848DA8E91E30 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.AppWatchdog;
+				PRODUCT_NAME = AppWatchdog;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		84F4444189E2BFC95CE714D3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.AppWatchdog;
+				PRODUCT_NAME = AppWatchdog;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		91B2F587C6BE382B01F60045 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.AppWatchdogTests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		E47FE8BCF9673631901828D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.AppWatchdogTests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		235AD9C4F2188BCA3F0EB47F /* Build configuration list for PBXNativeTarget "AppWatchdog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84C04BD3C210848DA8E91E30 /* Debug */,
+				84F4444189E2BFC95CE714D3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8E8876EF6A841DA6C052B829 /* Build configuration list for PBXProject "AppWatchdog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AFB3CEA19620E20CF1F6873 /* Debug */,
+				57969F5949A336843C0F6416 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A5E3BCA530F34463CC1CEDAD /* Build configuration list for PBXNativeTarget "AppWatchdogTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91B2F587C6BE382B01F60045 /* Debug */,
+				E47FE8BCF9673631901828D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 173B10522CB93BCA1A960178 /* Project object */;
+}

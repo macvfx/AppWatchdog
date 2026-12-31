@@ -34,6 +34,29 @@ Then it writes `~/Library/LaunchAgents/local.app-watchdog.plist` and loads it. R
 again after you change the script. Remove the agent with `./uninstall.sh`, which keeps
 your config and log.
 
+## Menu bar app
+
+`MenuBarApp/` is an optional SwiftUI app (macOS 14 or later) for the same watchdog. The
+agent still does the watching, so quitting the app stops nothing except its reminders.
+
+- See which apps are running, not running or paused, and pause or resume them.
+- Get a daily reminder while anything is paused, with a button to resume.
+- Add or remove watched apps in Settings. Overdue checks are still edited in `watchdog.conf`.
+- Show a Dock icon as well, if you want one. Turn on Open at login to keep the reminders coming.
+
+It uses the same config, pause files and log as the script, so a pause made in Terminal
+shows up in the app and the other way round.
+
+Download it from [Releases](https://github.com/macvfx/AppWatchdog/releases). If the agent
+isn't installed yet, the app's **Start** button installs it. To build the app yourself, open
+`MenuBarApp/AppWatchdog.xcodeproj` in Xcode, or run:
+
+```bash
+xcodebuild -project MenuBarApp/AppWatchdog.xcodeproj -scheme AppWatchdog -configuration Release
+```
+
+After changing `MenuBarApp/project.yml`, run `xcodegen generate` in that folder.
+
 ## Config
 
 `~/Library/Application Support/AppWatchdog/watchdog.conf`: tab-separated, `#` for comments.
@@ -67,6 +90,9 @@ W="$HOME/Library/Application Support/AppWatchdog/app-watchdog.sh"
 "$W" resume com.example.BackupApp
 "$W" pause all                    # everything, e.g. while testing builds
 ```
+
+`pause all` wins over everything: while it is on, `resume <bundle id>` changes nothing. Use
+`resume all`, or resume the one app from the menu bar app.
 
 If you quit a watched app without pausing it first, it is reopened within 5 minutes.
 
