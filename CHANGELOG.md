@@ -1,5 +1,11 @@
 # Changelog
 
+## Documentation, after 1.0.0
+
+- Added `USER-GUIDE.md` for the menu bar app.
+- The README now introduces the app first, with install and update steps for the app and for
+  the script. Before, it was organised around the script and mentioned the app partway down.
+
 ## Menu bar app 1.0.0 (build 1)
 
 ### Features
